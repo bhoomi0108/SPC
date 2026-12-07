@@ -1,0 +1,40 @@
+PRACTICAL NO. 16
+============================================================
+TITLE : Star Patterns
+LANGUAGE : C
+SOURCE FILE : practical16.c
+
+AIM:
+  To write a program to print the following patterns: (a) a right-angled
+  triangle of stars and (b) a pyramid of stars with 6 rows.
+
+THEORY:
+  Patterns are printed using nested loops. The outer loop controls the rows
+  and the inner loop controls the columns. For the pyramid, an extra loop
+  prints leading spaces.
+
+ALGORITHM:
+  1. Read/set rows = 6.
+  2. Pattern (a): for i = 1 to 6, print i stars followed by a new line.
+  3. Pattern (b): for i = 1 to 6, print (6 - i) spaces, then i stars separated by spaces.
+  4. Print a new line after each row.
+
+SAMPLE OUTPUT:
+  a)
+  *
+  * *
+  * * *
+  * * * *
+  * * * * *
+  * * * * * *
+  
+  b)
+       *
+      * *
+     * * *
+    * * * *
+   * * * * *
+  * * * * * *
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.

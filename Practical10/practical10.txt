@@ -1,0 +1,30 @@
+PRACTICAL NO. 10
+============================================================
+TITLE : Grade Calculator using if-else and switch-case
+LANGUAGE : C
+SOURCE FILE : practical10.c
+
+AIM:
+  To create a program that calculates grades based on marks using if-else /
+  else-if ladder and displays grade remarks using switch-case.
+
+THEORY:
+  The else-if ladder checks conditions from top to bottom and executes the
+  first true block. switch-case selects one of many blocks based on the value
+  of an integer or char expression; break stops fall-through. Grading used:
+  90-100 A, 75-89 B, 60-74 C, 40-59 D, below 40 F.
+
+ALGORITHM:
+  1. Read the marks.
+  2. Use an if-else ladder to set grade (A, B, C, D or F).
+  3. Use switch(grade) to print the remark for each grade.
+  4. Use default for invalid grades.
+  5. Print grade and remark.
+
+SAMPLE OUTPUT:
+  Enter marks: 82
+  Grade   : B
+  Remarks : Very Good
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.

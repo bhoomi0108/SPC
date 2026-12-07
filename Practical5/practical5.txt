@@ -1,0 +1,35 @@
+PRACTICAL NO. 5
+============================================================
+TITLE : Variables, Constants, Naming Conventions and Scope
+LANGUAGE : C
+SOURCE FILE : practical5.c
+
+AIM:
+  To declare variables of different types (int, float, char) and constants,
+  assign values and print them, and to experiment with naming conventions and
+  scope.
+
+THEORY:
+  A variable is a named memory location. A constant does not change and is
+  declared with const or #define. Names must start with a letter or underscore
+  and are case sensitive. A global variable is visible in the whole file, a
+  local variable only inside its block.
+
+ALGORITHM:
+  1. Declare a global variable and a const float.
+  2. Declare int, float and char variables in main().
+  3. Assign values and print them.
+  4. Declare a variable with the same name inside an inner block and print it.
+  5. Print again after the block to show scope.
+
+SAMPLE OUTPUT:
+  Age = 20
+  Price = 99.50
+  Grade = A
+  PI (constant) = 3.14
+  Global count = 10
+  Inside block: local x = 5
+  Outside block: x = 100
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.

@@ -1,0 +1,29 @@
+PRACTICAL NO. 12
+============================================================
+TITLE : Armstrong Number using for Loop
+LANGUAGE : C
+SOURCE FILE : practical12.c
+
+AIM:
+  To create a program to check whether a number is an Armstrong number or not
+  using a for loop.
+
+THEORY:
+  An Armstrong number is a number equal to the sum of its digits each raised
+  to the power of the number of digits. Example: 153 = 1^3 + 5^3 + 3^3 = 153.
+
+ALGORITHM:
+  1. Read the number n and store it in temp.
+  2. Count the digits d of n.
+  3. For each digit (n % 10), add digit^d to sum and divide n by 10.
+  4. If sum equals the original number, it is an Armstrong number; otherwise not.
+
+SAMPLE OUTPUT:
+  Enter a number: 153
+  153 is an Armstrong number.
+  
+  Enter a number: 123
+  123 is not an Armstrong number.
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.

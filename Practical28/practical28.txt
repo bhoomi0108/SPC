@@ -1,0 +1,27 @@
+PRACTICAL NO. 28
+============================================================
+TITLE : Add Two Complex Numbers using Structures
+LANGUAGE : C
+SOURCE FILE : practical28.c
+
+AIM:
+  To create a program to add two complex numbers using structures in C.
+
+THEORY:
+  A complex number a + bi has a real part and an imaginary part. A structure
+  with members real and imag represents it. Addition: (a+bi) + (c+di) = (a+c)
+  + (b+d)i.
+
+ALGORITHM:
+  1. Define struct Complex { float real, imag; }.
+  2. Read c1 and c2.
+  3. sum.real = c1.real + c2.real; sum.imag = c1.imag + c2.imag.
+  4. Print the result in the form a + bi.
+
+SAMPLE OUTPUT:
+  Enter first complex number (real imag): 3 4
+  Enter second complex number (real imag): 5 2
+  Sum = 8.0 + 6.0i
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.

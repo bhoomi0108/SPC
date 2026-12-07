@@ -1,0 +1,37 @@
+PRACTICAL NO. 4
+============================================================
+TITLE : User Input of Name, Age and Marks
+LANGUAGE : C
+SOURCE FILE : practical4.c
+
+AIM:
+  To write a C program that takes the name, age and marks in three subjects
+  from the user and prints the details in a formatted way.
+
+THEORY:
+  printf() prints formatted output and scanf() reads formatted input. Format
+  specifiers: %s (string), %d (int), %f (float). Width and precision, such as
+  %.2f, control the formatting. A string with spaces can be read using scanf("
+  %[^\n]").
+
+ALGORITHM:
+  1. Declare name[50], age, m1, m2, m3, total and average.
+  2. Read the name, age and the three marks using scanf().
+  3. Calculate total = m1 + m2 + m3.
+  4. Calculate average = total / 3.0.
+  5. Print all details in a neat format.
+
+SAMPLE OUTPUT:
+  Enter name: Rahul Sharma
+  Enter age: 19
+  Enter marks in 3 subjects: 78 85 90
+  
+  ------ STUDENT DETAILS ------
+  Name    : Rahul Sharma
+  Age     : 19
+  Marks   : 78, 85, 90
+  Total   : 253
+  Average : 84.33
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.
