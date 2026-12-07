@@ -1,0 +1,30 @@
+PRACTICAL NO. 1
+============================================================
+TITLE : Install C Compiler and First Hello World Program
+LANGUAGE : C
+SOURCE FILE : practical1.c
+
+AIM:
+  To install a C compiler (GCC / Code::Blocks), set up the IDE, and compile
+  and run the first "Hello, World!" program.
+
+THEORY:
+  A C program goes through four stages: preprocessing (#include and #define
+  are expanded), compilation (C to assembly), assembly (object code) and
+  linking (libraries are joined to produce the executable). GCC is the GNU C
+  compiler; Code::Blocks is an IDE that wraps a compiler. Every C program
+  starts execution from main(), and stdio.h provides printf().
+
+ALGORITHM:
+  1. Download and install GCC (MinGW on Windows) or Code::Blocks with the MinGW setup.
+  2. Open the IDE and create a new file named practical1.c.
+  3. Write #include <stdio.h> and the main() function.
+  4. Use printf("Hello, World!\n") inside main() and return 0.
+  5. Compile with: gcc practical1.c -o practical1
+  6. Run with: ./practical1 (Linux/Mac) or practical1.exe (Windows).
+
+SAMPLE OUTPUT:
+  Hello, World!
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.

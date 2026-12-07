@@ -1,0 +1,66 @@
+PRACTICAL NO. 7
+============================================================
+TITLE : Operators in C
+LANGUAGE : C
+SOURCE FILE : practical7.c
+
+AIM:
+  To implement a program performing arithmetic, relational, logical,
+  assignment, increment/decrement and bitwise operations and display the
+  results clearly.
+
+THEORY:
+  Operators perform operations on operands. Relational and logical operators
+  give 1 (true) or 0 (false). Bitwise operators (&, |, ^, ~, <<, >>) work on
+  individual bits. ++x increments before use, x++ increments after use.
+
+ALGORITHM:
+  1. Declare a = 12 and b = 5.
+  2. Print the results of +, -, *, / and %.
+  3. Print the results of ==, !=, >, <, >=, <=.
+  4. Print the results of &&, || and !.
+  5. Use =, +=, -=, *=, /=, %= on a variable c.
+  6. Demonstrate x++, ++x, x-- and --x.
+  7. Print the results of &, |, ^, ~, << and >>.
+
+SAMPLE OUTPUT:
+  a = 12, b = 5
+  --- Arithmetic ---
+  a + b = 17
+  a - b = 7
+  a * b = 60
+  a / b = 2
+  a % b = 2
+  --- Relational ---
+  a == b : 0
+  a != b : 1
+  a > b  : 1
+  a < b  : 0
+  a >= b : 1
+  a <= b : 0
+  --- Logical ---
+  (a>b && b>0) : 1
+  (a<b || b>0) : 1
+  !(a>b)       : 0
+  --- Assignment ---
+  c = a   : 12
+  c += b  : 17
+  c -= b  : 12
+  c *= b  : 60
+  c /= b  : 12
+  c %= b  : 2
+  --- Increment/Decrement (x = 5) ---
+  x++ : 5
+  ++x : 7
+  x-- : 7
+  --x : 5
+  --- Bitwise ---
+  a & b  = 4
+  a | b  = 13
+  a ^ b  = 9
+  ~a     = -13
+  a << 1 = 24
+  a >> 1 = 6
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.

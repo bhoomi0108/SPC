@@ -1,0 +1,27 @@
+PRACTICAL NO. 19
+============================================================
+TITLE : Prime Numbers Between Intervals using Function
+LANGUAGE : C
+SOURCE FILE : practical19.c
+
+AIM:
+  To write a program to display prime numbers between two intervals using a
+  function.
+
+THEORY:
+  A prime number is greater than 1 and divisible only by 1 and itself. A user-
+  defined function isPrime(n) returns 1 if n is prime and 0 otherwise. It is
+  enough to check divisors up to sqrt(n).
+
+ALGORITHM:
+  1. Define int isPrime(int n).
+  2. Read the lower and upper limits.
+  3. For each number from lower to upper, call isPrime().
+  4. Print the number if the function returns 1.
+
+SAMPLE OUTPUT:
+  Enter lower and upper limit: 10 30
+  Prime numbers between 10 and 30 are: 11 13 17 19 23 29
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.

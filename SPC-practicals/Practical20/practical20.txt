@@ -1,0 +1,31 @@
+PRACTICAL NO. 20
+============================================================
+TITLE : User-defined Functions: Factorial, Prime Check and Swap
+LANGUAGE : C
+SOURCE FILE : practical20.c
+
+AIM:
+  To write user-defined functions for (a) calculating factorial, (b) checking
+  a prime number and (c) swapping two numbers.
+
+THEORY:
+  A function is a reusable block of code with a name, parameters and return
+  type. Call by value passes a copy; call by reference (using pointers) lets
+  the function change the original variables, which is needed for swapping.
+
+ALGORITHM:
+  1. Define long factorial(int n) using a loop.
+  2. Define int isPrime(int n).
+  3. Define void swap(int *a, int *b) using a temporary variable.
+  4. In main(), read inputs, call each function and print the results.
+
+SAMPLE OUTPUT:
+  Enter a number: 5
+  Factorial of 5 = 120
+  Enter a number: 17
+  17 is a prime number.
+  Before swap: a = 10, b = 20
+  After swap : a = 20, b = 10
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.

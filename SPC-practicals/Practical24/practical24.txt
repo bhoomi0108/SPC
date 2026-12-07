@@ -1,0 +1,31 @@
+PRACTICAL NO. 24
+============================================================
+TITLE : Multiply Two Matrices using Multi-Dimensional Arrays
+LANGUAGE : C
+SOURCE FILE : practical24.c
+
+AIM:
+  To create a program to multiply two matrices using multi-dimensional arrays.
+
+THEORY:
+  Two matrices can be multiplied only if columns of the first equal rows of
+  the second. For A (r1 x c1) and B (c1 x c2), C[i][j] = sum over k of A[i][k]
+  * B[k][j]. The result is r1 x c2.
+
+ALGORITHM:
+  1. Read r1, c1, r2, c2 and check c1 == r2.
+  2. Read matrices A and B.
+  3. Initialise C with zeros.
+  4. Use three nested loops: C[i][j] += A[i][k] * B[k][j].
+  5. Print matrix C.
+
+SAMPLE OUTPUT:
+  Enter rows and columns of A: 2 2
+  Enter rows and columns of B: 2 2
+  A = 1 2 / 3 4,  B = 5 6 / 7 8
+  Product matrix:
+  19  22
+  43  50
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.

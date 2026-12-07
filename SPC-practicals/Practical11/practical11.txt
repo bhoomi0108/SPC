@@ -1,0 +1,27 @@
+PRACTICAL NO. 11
+============================================================
+TITLE : Sum of First n Natural Numbers using while Loop
+LANGUAGE : C
+SOURCE FILE : practical11.c
+
+AIM:
+  To create a program using a while loop to print the sum of the first n
+  natural numbers.
+
+THEORY:
+  A while loop repeats a block as long as its condition is true. The sum of
+  the first n natural numbers is n(n+1)/2, which we calculate by repeated
+  addition.
+
+ALGORITHM:
+  1. Read n.
+  2. Set i = 1 and sum = 0.
+  3. While i <= n: sum = sum + i, then i = i + 1.
+  4. Print sum.
+
+SAMPLE OUTPUT:
+  Enter n: 10
+  Sum of first 10 natural numbers = 55
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.

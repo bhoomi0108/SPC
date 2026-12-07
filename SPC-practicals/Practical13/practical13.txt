@@ -1,0 +1,28 @@
+PRACTICAL NO. 13
+============================================================
+TITLE : Count Digits and Reverse of a Number
+LANGUAGE : C
+SOURCE FILE : practical13.c
+
+AIM:
+  To create a program to count the digits in a number and also print the
+  reverse of the number.
+
+THEORY:
+  The last digit of a number is obtained with n % 10 and the last digit is
+  removed with n / 10. Repeating this until n becomes 0 lets us count the
+  digits and build the reverse (rev = rev * 10 + digit).
+
+ALGORITHM:
+  1. Read n.
+  2. Set count = 0 and rev = 0.
+  3. While n != 0: digit = n % 10, rev = rev*10 + digit, n = n/10, count++.
+  4. Print count and rev.
+
+SAMPLE OUTPUT:
+  Enter a number: 12345
+  Number of digits = 5
+  Reverse number   = 54321
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.

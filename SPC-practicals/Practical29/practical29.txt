@@ -1,0 +1,32 @@
+PRACTICAL NO. 29
+============================================================
+TITLE : Employee Information: Array of Structure and Array within Structure
+LANGUAGE : C
+SOURCE FILE : practical29.c
+
+AIM:
+  To store the information of five employees using both the array of structure
+  and the array within a structure concepts.
+
+THEORY:
+  An array of structure holds many employee records (emp[5]). An array within
+  a structure holds related values inside one record: name[] is a character
+  array and salary[3] stores the salary of the last three months.
+
+ALGORITHM:
+  1. Define struct Employee { int id; char name[20]; float salary[3]; }.
+  2. Declare Employee emp[5].
+  3. Read id, name and 3 salaries for each employee.
+  4. Calculate the total salary of each employee.
+  5. Display all the details.
+
+SAMPLE OUTPUT:
+  ID   Name    Salary(M1,M2,M3)          Total
+  101  Amit    20000 21000 22000         63000
+  102  Neha    25000 25000 26000         76000
+  103  Ravi    18000 18500 19000         55500
+  104  Priya   30000 30000 31000         91000
+  105  Karan   22000 22500 23000         67500
+
+CONCLUSION:
+  The program was compiled and executed successfully and the output was verified.
